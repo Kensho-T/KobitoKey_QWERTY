@@ -108,10 +108,10 @@
 
         layer_4 {
             bindings = <
-&trans        &trans    &trans  &kp LEFT_BRACKET  &kp RIGHT_BRACKET  &trans  &trans  &trans  &trans  &trans
-&trans        &trans    &trans  &trans            &trans             &trans  &trans  &trans  &trans  &trans
-&PARENTHESES  &BRACKET  &BRACE  &DUBLEQUOTES      &SINGLEQUATES      &trans  &trans  &trans  &trans  &trans
-&trans        &trans    &trans  &trans            &trans             &trans  &trans  &trans  &trans  &trans
+&trans        &trans    &kp SINGLE_QUOTE  &kp LEFT_BRACKET  &kp RIGHT_BRACKET  &trans  &trans  &trans  &trans  &trans
+&trans        &trans    &trans            &trans            &trans             &trans  &trans  &trans  &trans  &trans
+&PARENTHESES  &BRACKET  &BRACE            &DUBLEQUOTES      &SINGLEQUATES      &trans  &trans  &trans  &trans  &trans
+&trans        &trans    &trans            &trans            &trans             &trans  &trans  &trans  &trans  &trans
             >;
         };
     };
